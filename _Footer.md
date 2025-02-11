@@ -21,7 +21,6 @@ iRVision utilise plusieurs méthodes pour identifier et traiter les différentes
 Correspondance de motifs géométriques (GPM - Geometric Pattern Matching)
 
 Reconnait les formes basées sur un modèle enregistré.
-Fonctionne bien pour les objets ayant une forme stable et bien définie​R-30iB_Plus_iRVision_2D….
-Recherche de contours
+Fonctionne bien pour les objets ayant une forme stable et bien définie​
 
 Détecte les formes en analysant les contours d’un objet dans l’image.
