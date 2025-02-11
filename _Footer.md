@@ -1,4 +1,4 @@
-1. Configuration des formes dans iRVision
+# 1. Configuration des formes dans iRVision
 Pour configurer les formes dans iRVision, suivez les étapes suivantes :
 
 * Créer un processus de vision
