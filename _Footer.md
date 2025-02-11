@@ -25,12 +25,3 @@ Fonctionne bien pour les objets ayant une forme stable et bien définie​R-30iB
 Recherche de contours
 
 Détecte les formes en analysant les contours d’un objet dans l’image.
-Moins robuste face aux variations d’éclairage et de contraste​R-30iB_Plus_iRVision_2D….
-Détection par correspondance multi-vues (2D Multi-View Vision Process)
-
-Utilise plusieurs caméras pour comparer les formes sous différents angles.
-Améliore la précision en réduisant les erreurs dues à la perspective​R-30iB_Plus_iRVision_2D….
-Vision en 3D (3D Tri-View Vision Process)
-
-Utilise trois vues différentes pour détecter un objet en trois dimensions.
-Permet d’évaluer la position et l’orientation complètes d’un objet​R-30iB_Plus_iRVision_2D….
